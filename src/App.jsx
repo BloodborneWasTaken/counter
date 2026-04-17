@@ -1,40 +1,37 @@
 import Card from "./components/Card/Card";
 import "./App.css";
+import { useState } from "react";
 function App() {
-  const people = [
-    { fullName: "hosein eskandari", age: 22, job: "teacher", gender: "man" },
-    { fullName: "zahra asghari", age: 17, job: "student", gender: "woman" },
-    {
-      fullName: "mohammad mahdi jerban",
-      age: 11,
-      job: "student",
-      gender: "man",
-    },
-    { fullName: "fatemeh asghari", age: 17, job: "student", gender: "woman" },
-    { fullName: "arshia zahedi", age: 17, job: "student", gender: "man" },
-    { fullName: "marzie zarei", age: 17, job: "student", gender: "woman" },
-    {
-      fullName: "mohammad amin eshaghi",
-      age: 16,
-      job: "student",
-      gender: "man",
-    },
-    { fullName: "reyhane ahmadi", age: 17, job: "student", gender: "woman" },
-    { fullName: "ilya ghasemi", age: 14, job: "student", gender: "man" },
-  ];
+  const [counter, setCounter] = useState(0);
+
+  const plusHandller = () => {
+    setCounter(counter + 1)
+  }
+
+  const plus5Handller = () => {
+    setCounter(counter + 5)
+  }
+
+  const minusHandller = () => {
+    setCounter(counter - 1)
+  }
+
+  const minus5Handller = () => {
+    setCounter(counter - 5)
+  }
+
+  const resetHandller = () => {
+    setCounter(0)
+  }
   return (
     <div className="card-list">
-      {people.map((people) => {
-        return (
-          <Card
-            fullName={people.fullName}
-            age={people.age}
-            job={people.job}
-            gender={people.gender}
-            key={people.fullName}
-          />
-        );
-      })}
+      <h1>hello react</h1>
+      <h2>{counter}</h2>
+      <button onClick={plusHandller}>+1</button>
+      <button onClick={minusHandller}>-1</button>
+      <button onClick={resetHandller}>reset</button>
+      <button onClick={plus5Handller}>+5</button>
+      <button onClick={minus5Handller}>-5</button>
     </div>
   );
 }

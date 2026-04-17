@@ -12,3 +12,40 @@
   margin-top: 10px;
   margin-left: 20px;
 }
+
+button {
+  background-color: gold;
+  border: 5px solid rgb(255, 51, 51);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  box-shadow: 0 6px 12px #303030;
+  transition: all 0.5s ease;
+}
+
+button:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 50px #303030;
+  background-color: rgb(255, 51, 51);
+  border: 5px solid gold;
+}
+
+h1 {
+  background-color: gold;
+  border: 5px solid rgb(255, 51, 51);
+  width: 200px;
+  height: 100px;
+  padding-top: 22px;
+  padding-left: 15px;
+  border-radius: 20px;
+  box-shadow: 0 6px 12px #303030;
+  transition: all 1s ease;
+}
+
+h1:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 50px #303030;
+  background-color: rgb(255, 51, 51);
+  border-radius: 70px;
+  border: 5px solid gold;
+}
