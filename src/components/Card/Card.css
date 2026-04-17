@@ -1,0 +1,7 @@
+.card{
+    display: flex;
+    background-color: rgb(255, 126, 126);
+    width: 200px;
+    height: 300px;
+    justify-content: space-between;
+}
