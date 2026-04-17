@@ -1,7 +1,37 @@
-.card{
-    display: flex;
-    background-color: rgb(255, 126, 126);
-    width: 200px;
-    height: 300px;
-    justify-content: space-between;
+.card {
+  display: flex;
+  background-color: rgb(255, 126, 126);
+  width: 200px;
+  height: 200px;
+  margin-top: 50px;
+  padding: 20px;
+  border-radius: 50px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border: 5px solid greenyellow;
+  box-shadow:0 6px 12px #303030 ;
+  transition: all 0.5s ease;
+}
+
+.card:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 6px 50px #303030;
+}
+
+.man {
+  background-color: rgb(255, 132, 0);
+}
+
+.man:hover{
+  background-color: red;
+  border: 5px solid rgb(255, 132, 0);
+}
+
+.woman {
+  background-color: rgb(255, 83, 112);
+}
+
+.woman:hover{
+  background-color: pink;
+  border: 5px solid rgb(255, 83, 112);
 }
